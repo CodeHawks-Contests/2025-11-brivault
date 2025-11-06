@@ -55,6 +55,8 @@ Compatibilities:
 ```bash
 git clone https://github.com/CodeHawks-Contests/2025-11-brivault.git
 
+forge install foundry-rs/forge-std
+
 forge install OpenZeppelin/openzeppelin-contracts
 
 forge install vectorized/solady
